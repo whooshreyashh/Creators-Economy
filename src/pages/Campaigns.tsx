@@ -3,8 +3,7 @@ import { Shader, ChromaFlow, FilmGrain, FlutedGlass, Swirl } from 'shaders/react
 import { 
   ArrowRight, Clock, Menu, X, Filter, Search, TrendingUp, 
   Users, Zap, Sparkles, Star, Eye, ThumbsUp, Calendar, 
-  MapPin, DollarSign, ChevronDown, ChevronUp, Twitter, 
-  Linkedin, Instagram, Youtube, CheckCircle
+  MapPin, DollarSign, ChevronDown, ChevronUp, CheckCircle 
 } from 'lucide-react'
 
 const TextRoll = ({ text }: { text: string }) => (

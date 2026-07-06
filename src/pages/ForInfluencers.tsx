@@ -4,7 +4,7 @@ import {
   ArrowRight, Clock, Menu, X, Users, TrendingUp, Sparkles, 
   Award, BarChart3, CheckCircle, Star, Zap, Shield, Heart, 
   Globe, Camera, Video, PenTool, MessageCircle, DollarSign,
-  ChevronDown, ChevronUp, Twitter, Linkedin, Instagram, Youtube
+  ChevronDown, ChevronUp 
 } from 'lucide-react'
 
 const TextRoll = ({ text }: { text: string }) => (
